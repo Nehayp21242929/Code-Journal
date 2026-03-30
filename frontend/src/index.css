@@ -1,2 +1,8 @@
 @import "tailwindcss";
 
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px rgb(5, 5, 78) inset;
+  -webkit-text-fill-color: white;
+}
