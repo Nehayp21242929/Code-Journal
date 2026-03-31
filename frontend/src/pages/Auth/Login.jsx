@@ -55,6 +55,27 @@ const Login = () => {
             LOGIN
           </button>
 
+          <div className="flex items-center gap-3 my-4">
+           <div className="flex-1 h-[1px] bg-slate-600"></div>
+           <span className="text-white text-sm">OR</span>
+           <div className="flex-1 h-[1px] bg-slate-600"></div>
+          </div>
+
+          <button type="button"
+           className="w-full flex items-center justify-center gap-3 bg-white/5 backdrop-blur-sm border border-white/10 text-white py-2.5 rounded-md hover:bg-white/10 transition active:bg-blue-700">
+            <img src="https://www.svgrepo.com/show/475656/google-color.svg"
+              alt="Google"
+              className="w-5 h-5"/>
+            Continue with Google
+          </button>
+          <button type="button"
+           className="w-full flex items-center justify-center gap-3 bg-white/5 backdrop-blur-sm border border-white/10 text-white py-2.5 rounded-md hover:bg-white/10 transition mt-3 active:bg-blue-700">
+          <img src="https://www.svgrepo.com/show/512317/github-142.svg"
+           alt="GitHub"
+           className="w-5 h-5 invert"/>
+           Continue with GitHub
+          </button>
+
           <p className='text-white font-light'>Don't have an account?{" "} 
             <Link className='text-[14px] text-slate-400 mt-3 hover:underline' to='/signup'>
             SignUp 
