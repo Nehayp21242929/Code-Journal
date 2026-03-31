@@ -3,15 +3,12 @@ import Img1 from '../assets//download (2).jpg'
 
 const AuthLayout = ({children}) => {
   return (
-         <div className='min-h-screen flex bg-gradient-to-b from-[#000103] via-[#071e58] to-[#1e41a1]'>
-  
-  <div className='w-full flex'>
-    
-    <div className='h-screen hidden md:block md:w-1/2 p-3 relative'>
-      
+  <div className='min-h-screen w-full flex bg-gradient-to-b from-[#000103] via-[#071e58] to-[#1e41a1]'>
+     
+     <div className='h-screen hidden md:block md:w-1/2 p-3 relative'> 
       <img 
         src={Img1} 
-        alt="--" 
+        alt="Auth" 
         className='w-full h-full object-fill rounded-md'
       />
       <div className='absolute top-3/4 text-white p-4'> 
@@ -24,10 +21,7 @@ const AuthLayout = ({children}) => {
       {children}
     </div>
 
-  </div>
-
-</div>
-
+ </div>
   )
 }
 
